@@ -1,6 +1,6 @@
 ### Hi, I'm J Srinivasalu 👋
 
-**Software Engineer & Team Lead at IBM Software (Bengaluru, India)** — turning ambiguous engineering problems into simple, dependable software, from backend APIs to agentic AI.
+**Software Engineer at IBM Software (Bengaluru, India)** — turning ambiguous engineering problems into simple, dependable software, from backend APIs to agentic AI.
 
 ---
 
