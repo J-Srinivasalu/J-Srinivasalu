@@ -1,13 +1,13 @@
 ### Hi, I'm J Srinivasalu 👋
 
-**Software Engineer & Team Lead at IBM Software (Bengaluru, India)** — building distributed backend systems, agentic AI tooling (MCP), Kubernetes workload orchestration, and discrete-event validation simulators in **Java and Python**.
+**Software Engineer & Team Lead at IBM Software (Bengaluru, India)** — building backend services, agentic AI tooling (MCP), logic-based Kubernetes API pod scaling, and discrete-event validation simulators in **Java and Python**.
 
 ---
 
 ### What I Work On
 - **Team & Workstream Leadership:** Team & Scrum Lead for an enterprise modernization workstream across multiple consecutive GA releases.
 - **Agentic AI & Log Analytics:** Model Context Protocol (MCP) tools (Java/Open Liberty, Python), FastAPI + DuckDB log analytics with NL2SQL and LLM summaries.
-- **Cloud & Platform Engineering:** On-demand Kubernetes pod lifecycle orchestration (K8s APIs) for isolated stateful DuckDB workloads; shared multi-auth connectivity layer (`mTLS`, `TLS`, `Basic Auth`) adopted across product workstreams.
+- **Per-Analysis K8s API Scaling & Security:** Logic-based, on-demand per-analysis pod scaling via Kubernetes APIs (one isolated DuckDB pod per session, rather than CPU/memory autoscaling); shared multi-auth connectivity layer (`mTLS`, `TLS`, `Basic Auth`) adopted across product workstreams.
 - **Migration Acceleration & R&D:** Runtime schedule time-compression for multi-day validation runs and an offline Python discrete-event validation simulator built for large-scale enterprise job schedules.
 
 ---
