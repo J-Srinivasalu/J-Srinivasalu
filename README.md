@@ -1,6 +1,6 @@
 ### Hi, I'm J Srinivasalu 👋
 
-**Software Engineer & Team Lead at IBM Software (Bengaluru, India)** — building backend services, agentic AI tooling (MCP), logic-based Kubernetes API pod scaling, and discrete-event validation simulators in **Java and Python**.
+**Software Engineer & Team Lead at IBM Software (Bengaluru, India)** — turning ambiguous engineering problems into simple, dependable software, from backend APIs to agentic AI.
 
 ---
 
