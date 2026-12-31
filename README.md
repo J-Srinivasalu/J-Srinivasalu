@@ -5,10 +5,10 @@
 ---
 
 ### What I Work On
-- **Team & Workstream Leadership:** Team & Scrum Lead for an enterprise modernization workstream across three consecutive GA releases (`v1.0`–`v2.0`).
+- **Team & Workstream Leadership:** Team & Scrum Lead for an enterprise modernization workstream across multiple consecutive GA releases.
 - **Agentic AI & Log Analytics:** Model Context Protocol (MCP) tools (Java/Open Liberty, Python), FastAPI + DuckDB log analytics with NL2SQL and LLM summaries.
-- **Cloud & Platform Engineering:** On-demand Kubernetes pod lifecycle orchestration (K8s APIs) for isolated stateful DuckDB workloads; shared multi-auth connectivity layer (`mTLS`, `TLS`, `Basic Auth`) adopted across all 5 product workstreams.
-- **Migration Acceleration & R&D:** Runtime schedule time-compression (2x+ live validation speedup) and an offline Python discrete-event validation simulator evaluated across 180K+ job definitions.
+- **Cloud & Platform Engineering:** On-demand Kubernetes pod lifecycle orchestration (K8s APIs) for isolated stateful DuckDB workloads; shared multi-auth connectivity layer (`mTLS`, `TLS`, `Basic Auth`) adopted across product workstreams.
+- **Migration Acceleration & R&D:** Runtime schedule time-compression for multi-day validation runs and an offline Python discrete-event validation simulator built for large-scale enterprise job schedules.
 
 ---
 
