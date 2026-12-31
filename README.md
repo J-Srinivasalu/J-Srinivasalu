@@ -1,6 +1,6 @@
 ### Hi, I'm J Srinivasalu 👋
 
-**Software Engineer & Team Lead at IBM Software (Bengaluru, India)** — building distributed backend systems, agentic AI tooling (MCP, NL2SQL), Kubernetes workload orchestration, and discrete-event validation simulators in **Java, Python, and TypeScript**.
+**Software Engineer & Team Lead at IBM Software (Bengaluru, India)** — building distributed backend systems, agentic AI tooling (MCP), Kubernetes workload orchestration, and discrete-event validation simulators in **Java and Python**.
 
 ---
 
@@ -19,7 +19,7 @@
 ---
 
 ### Core Stack
-`Java (8–21)` · `Python` · `TypeScript` · `SQL` · `Spring Boot` · `FastAPI` · `Open Liberty` · `MCP` · `LangChain` · `NL2SQL` · `DuckDB` · `Kubernetes (K8s APIs)` · `Docker` · `TLS/mTLS` · `AWS` · `Azure`
+`Java (8–21)` · `Python` · `SQL` · `Shell` · `Spring Boot` · `FastAPI` · `Open Liberty` · `MCP` · `LangChain` · `NL2SQL` · `DuckDB` · `Kubernetes (K8s APIs)` · `Docker` · `TLS/mTLS` · `AWS` · `Azure`
 
 ---
 
